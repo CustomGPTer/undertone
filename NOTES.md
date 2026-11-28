@@ -1,7 +1,5 @@
-Undertone 1.2.1 ties Undertone into TorusApps.com.
+Undertone 1.2.2 fixes the app closing as soon as it opened.
 
-- The update check now reads the signed TorusApps catalogue; Update available opens Undertone's page on torusapps.com instead of downloading inside the app.
-- Settings adds the website, More apps (torusapps.com), the privacy policy, hello@torusapps.com and Developed by Jonathan Jackson.
-- A new 2-second opening screen, and Android 12+ opens on Undertone's own colours with no white flash.
+- 1.2.1's new opening screen tried to load the icon's background as a picture, which Android refuses, so Undertone closed on every launch. The background is now drawn directly and the opening screen plays as intended.
 
 Installs over the earlier version and keeps everything.
