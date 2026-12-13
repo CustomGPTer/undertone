@@ -12,7 +12,32 @@
 
 Search for a song and Undertone plays just the sound, with the screen off. Build a library and playlists, use the home-screen widgets, cast to a speaker, and back everything up to your own Google Drive.
 
-> **Please read before you download:** Some uses of Undertone can break the law. [What the law says](https://torusapps.com/law/#undertone).
+### Playing
+
+- **Audio only, always the best quality:** The highest sound quality on offer, without the picture.
+- **Loads the next song ahead:** So a song carries on through a weak signal. Nothing is kept on the phone.
+- **Endless:** When the queue runs out, Undertone carries on with similar songs, if you want it to.
+- **Sleep timer:** Stop after a set time or at the end of the song.
+
+### Your music
+
+- **Library and playlists:** Sort, search and shuffle. Bring in playlists from a link.
+- **Removed songs flagged:** If a song disappears from the site, Undertone says so and suggests a replacement.
+- **Lyrics:** Synced lyrics where they are available.
+- **Skip the talking:** Optionally skip non-music parts such as intros, using a shared community list.
+
+### Everywhere you listen
+
+- **Widgets:** One resizable player widget, plus one-tap playlist buttons.
+- **Lock screen and notification:** With shuffle and repeat, or hidden if you prefer.
+- **Android Auto and Bluetooth:** Browse and play from the car.
+- **Casting:** Send the sound to speakers and TVs that support casting.
+
+### Keeping it safe
+
+- **Google Drive backup:** Library, playlists, settings and history, in a hidden folder only Undertone can see.
+- **A copy to a file:** Save a backup file anywhere you like, and load it back.
+- **New-version notice:** Undertone tells you when a newer version is out.
 
 ## Download the Undertone APK
 
