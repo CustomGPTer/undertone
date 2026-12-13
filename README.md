@@ -39,6 +39,8 @@ Search for a song and Undertone plays just the sound, with the screen off. Build
 - **A copy to a file:** Save a backup file anywhere you like, and load it back.
 - **New-version notice:** Undertone tells you when a newer version is out.
 
+> **Please read before you download:** Some uses of Undertone can break the law. [What the law says](https://torusapps.com/law/#undertone).
+
 ## Download the Undertone APK
 
 - **Official download:** [torusapps.com/undertone](https://torusapps.com/undertone/), where you confirm you have read the note above before the APK downloads.
