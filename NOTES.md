@@ -1,11 +1,10 @@
-Undertone 1.2.5
+Undertone 1.2.6
 
-- Google casting is gone. The cast button now opens Undertone's own list of DLNA TVs and speakers on your Wi-Fi. No Google services are used.
-- Play, pause, skip, seek, volume, the queue and the sleep timer all work from the phone, and playback carries on with the screen off.
-- Undertone only looks for TVs and speakers while the list is open. It shares only the song being played, only with the one you picked, and stops when casting ends.
-- Chromecasts and Google speakers don't work with this. If nothing is found, Undertone says so and tells you what to check, including a VPN.
-- New languages: Indonesian, Turkish and Italian. That makes 11.
-- Fixed: on Now Playing, the song title and the Previous, Next and menu buttons were black on a dark background. They are now white.
-- Google Drive backup and its sign-in are unchanged.
+- Fixed: if the Wi-Fi dropped just as the list of TVs and speakers was opened, the app could close. It now stays open and says what to check.
+- Fixed: one song a TV or speaker wouldn't take could stop the whole queue. It is now reported and skipped, like any other song that fails.
+- Fixed: one missed message to a TV or speaker could end casting. It is now sent again.
+- Fixed: a TV that reports what it is playing in its own way could be mistaken for one that had been taken over by something else.
+- The phone can now rest as soon as the last song has finished on a TV or speaker. It used to be kept awake for up to six hours, which used battery.
+- The volume slider always starts at the TV or speaker's own volume.
 
 Installs over the earlier version and keeps everything.
