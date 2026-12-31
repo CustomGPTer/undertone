@@ -10,7 +10,7 @@
 
 ## About Undertone
 
-Search for a song and Undertone plays just the sound, with the screen off. Build a library and playlists, use the home-screen widgets, cast to a speaker, and back everything up to your own Google Drive.
+Search for a song and Undertone plays just the sound, with the screen off. Build a library and playlists, use the home-screen widgets, play on a TV or speaker over your Wi-Fi, and back everything up to your own Google Drive.
 
 ### Playing
 
@@ -25,13 +25,14 @@ Search for a song and Undertone plays just the sound, with the screen off. Build
 - **Removed songs flagged:** If a song disappears from the site, Undertone says so and suggests a replacement.
 - **Lyrics:** Synced lyrics where they are available.
 - **Skip the talking:** Optionally skip non-music parts such as intros, using a shared community list.
+- **Eleven languages:** English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese.
 
 ### Everywhere you listen
 
 - **Widgets:** One resizable player widget, plus one-tap playlist buttons.
 - **Lock screen and notification:** With shuffle and repeat, or hidden if you prefer.
 - **Android Auto and Bluetooth:** Browse and play from the car.
-- **Casting:** Send the sound to speakers and TVs that support casting.
+- **TVs and speakers:** Tap the cast button to play on a DLNA TV or speaker on your Wi-Fi, with everything controlled from the phone. No Google services, so Chromecasts and Google speakers don't work with it.
 
 ### Keeping it safe
 
